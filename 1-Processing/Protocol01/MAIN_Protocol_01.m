@@ -38,10 +38,12 @@ MainFolder           = 'C:\Users\franc\Desktop\Programming\03_Outputs\Clinique_D
 Folder.preprocessing = [MainFolder,'\0-Preprocessing\'];
 Folder.toolbox       = [MainFolder,'\1-Processing\Protocol01\'];
 Folder.data          = uigetdir(); % Patient folder defined by GUI
-Folder.dependencies  = [MainFolder,'1-Processing\dependencies\'];
+Folder.dataLong      = Folder.data; % Chemin réel, conservé pour y revenir à la fin
+Folder.dependencies  = [MainFolder,'\1-Processing\dependencies\'];
 addpath(genpath(Folder.dependencies));
 addpath(Folder.toolbox);
 addpath(Folder.preprocessing);
+Folder.data          = EnsureShortDataPath(Folder.data); % Raccourcit le chemin (subst) si trop long pour Windows/btk
 disp(' ');
 
 % -------------------------------------------------------------------------
@@ -227,5 +229,9 @@ save([Folder.data,'\',num2str(Patient.ID),'-',Session.ID,'-',datestr(Session.dat
 % STOP ALL PROCESSES
 % -------------------------------------------------------------------------
 close all;
-cd([Folder.data,'\']);
+cd(Folder.toolbox); % Quitter le lecteur virtuel avant de le démapper
+if ispc
+    system('subst S: /d'); % Démappe le lecteur virtuel utilisé pour raccourcir le chemin
+end
+cd([Folder.dataLong,'\']);
 toc
