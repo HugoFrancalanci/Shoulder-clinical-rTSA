@@ -1,1 +1,9 @@
 0-Preprocessing/dependencies/*.exe
+
+# Patient data: never commit
+*_local.m
+Session.xlsx
+/2-Patients/
+/Patients tests/
+*.qtm
+*.qpr
