@@ -2,7 +2,7 @@
   <img src="docs/banner.png" alt="Hôpitaux Universitaires de Genève et B-Lab" width="640">
 </p>
 
-<h1 align="center">Shoulder Clinique</h1>
+<h1 align="center">Shoulder Clinical rTSA</h1>
 
 <p align="center">
   Une toolbox MATLAB pour traiter les données biomécaniques de l’épaule<br>
