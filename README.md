@@ -97,3 +97,7 @@ Console messages and reports are in French.
 ## Privacy
 
 This repository is for code only. Session sheets, recordings and local patient lists (`*_local.m`) stay outside it and are ignored by Git.
+
+## License
+
+[CC BY-NC 4.0](LICENSE.md): reuse with credit to the authors, no commercial use. Third-party functions in the `dependencies/` folders keep their own license.

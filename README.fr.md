@@ -97,3 +97,7 @@ Les messages et les rapports sont en français.
 ## Confidentialité
 
 Ce dépôt est réservé au code. Les fiches de session, les enregistrements et les listes locales de patients (`*_local.m`) restent en dehors et sont ignorés par Git.
+
+## Licence
+
+[CC BY-NC 4.0](LICENSE.md) : réutilisation possible en citant les auteurs, sans usage commercial. Les fonctions tierces des dossiers `dependencies/` gardent leur propre licence.
