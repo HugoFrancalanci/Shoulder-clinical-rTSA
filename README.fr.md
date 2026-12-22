@@ -20,8 +20,6 @@
 
 ![Le même mouvement du bras avant et après l’opération, puis l’élévation du bras pour tout le groupe](docs/apercu_fr.png)
 
-<p align="center"><sub>Figure tracée à partir de vrais enregistrements, sans aucune information identifiante.</sub></p>
-
 ## Pourquoi
 
 Aux Hôpitaux universitaires de Genève (HUG), l’analyse quantifiée de l’épaule mesure le mouvement avant et après une arthroplastie inversée. Chaque session produit de nombreux enregistrements de mouvement, de muscles et de force.

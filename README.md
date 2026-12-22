@@ -20,8 +20,6 @@
 
 ![The same arm movement before and after surgery, then arm elevation for the whole group](docs/overview_en.png)
 
-<p align="center"><sub>Drawn from real recordings, without any identifying information.</sub></p>
-
 ## Why
 
 At the Geneva University Hospitals (HUG), quantified shoulder analysis measures how the shoulder moves before and after reverse shoulder arthroplasty. Each session produces many motion, muscle and force recordings.
