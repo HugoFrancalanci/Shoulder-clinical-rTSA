@@ -18,7 +18,9 @@
 
 <p align="center"><a href="README.md">English</a> | <b>Français</b></p>
 
-![Trois étapes : capturer le mouvement de l’épaule, traiter les angles, les cycles et l’activité musculaire, comparer avant et après l’opération](docs/apercu_fr.svg)
+![Le même mouvement du bras avant et après l’opération, puis l’élévation du bras pour tout le groupe](docs/apercu_fr.png)
+
+<p align="center"><sub>Figure tracée à partir de vrais enregistrements, sans aucune information identifiante.</sub></p>
 
 ## Pourquoi
 

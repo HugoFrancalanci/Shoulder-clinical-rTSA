@@ -18,7 +18,9 @@
 
 <p align="center"><b>English</b> | <a href="README.fr.md">Français</a></p>
 
-![Three steps: capture shoulder movement, process angles, cycles and muscle activity, compare before and after surgery](docs/overview_en.svg)
+![The same arm movement before and after surgery, then arm elevation for the whole group](docs/overview_en.png)
+
+<p align="center"><sub>Drawn from real recordings, without any identifying information.</sub></p>
 
 ## Why
 
